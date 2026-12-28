@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.google-login.example.com,phishing,"https://www., no path"
+https://www.paypal-verify.example.net,phishing,"https://www., no path"
+https://www.paypa1-security.com,phishing,look-alike characters
+https://www.paypal.com.account-verify.example.net,phishing,brand in a subdomain
+https://www.secure-account-verification.com,phishing,bait words
+https://www.novatech-almaty-demo.com/catalog/products/security/software,legitimate,long path
+http://www.greenfield-market-demo.com,legitimate,http instead of https
+https://blueorbit-kazakhstan-demo.com,legitimate,no www.
+https://www.sunrise-shop-demo.com/search?q=electronics&category=computers,legitimate,query string
+https://support.novaworks-astana-demo.com/help/account/settings,legitimate,subdomain and path

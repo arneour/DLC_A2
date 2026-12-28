@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.google-login.example.com,phishing,"https://www., no path",0.005,0,True
+https://www.paypal-verify.example.net,phishing,"https://www., no path",0.01,0,True
+https://www.paypa1-security.com,phishing,look-alike characters,0.008,0,True
+https://www.paypal.com.account-verify.example.net,phishing,brand in a subdomain,0.051,0,True
+https://www.secure-account-verification.com,phishing,bait words,0.022,0,True
+https://www.novatech-almaty-demo.com/catalog/products/security/software,legitimate,long path,1.0,1,True
+http://www.greenfield-market-demo.com,legitimate,http instead of https,1.0,1,True
+https://blueorbit-kazakhstan-demo.com,legitimate,no www.,1.0,1,True
+https://www.sunrise-shop-demo.com/search?q=electronics&category=computers,legitimate,query string,1.0,1,True
+https://support.novaworks-astana-demo.com/help/account/settings,legitimate,subdomain and path,1.0,1,True
